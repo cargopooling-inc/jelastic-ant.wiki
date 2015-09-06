@@ -6,7 +6,7 @@
 
 2) Copy jars into **examples/build/** folder
 
-3) Configure params
+3) Configure parameters
 
 4) Execute Ant Task!
 
